@@ -1,0 +1,175 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Purpose in Bloom by Michelle — bespoke event design and editorial styling that transforms celebrations into beautifully intentional experiences." />
+  <title>Purpose in Bloom by Michelle</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}?v=6">
+
+
+  <!-- Favicon (optional, replace with your own asset) -->
+  <link rel="icon" href="{{ url_for('static', filename='images/favicon.ico') }}" type="image/x-icon" />
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar" role="navigation">
+    <div class="nav-container">
+      <a class="brand" href="#home">
+        <span class="brand-mark" aria-hidden="true">PB</span>
+        <span class="brand-text">Purpose in Bloom</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header id="home" class="hero">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <p class="eyebrow">Bespoke Event Curator</p>
+        <h1>Events designed to feel intimate, elegant, and effortless.</h1>
+        <p class="hero-copy">Purpose in Bloom specializes in soulful event direction and editorial styling that honors your story, elevates your vision, and leaves a lasting impression.</p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Book a Consultation</a>
+          <a href="#services" class="btn btn-secondary">Explore Services</a>
+        </div>
+      </div>
+      <div class="hero-card-wrapper">
+        <div class="hero-card">
+          <p class="hero-card-label">Editorial Event Direction</p>
+          <h2>Create a celebration that feels personal and polished.</h2>
+          <p class="hero-card-copy">We design experiences with thoughtful layers, refined details, and a quiet sense of luxury.</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section id="about" class="section about">
+    <div class="section-inner about-inner">
+      <div class="section-copy">
+        <p class="eyebrow">Meet Michelle</p>
+        <h2>Crafting intentional moments for meaningful celebrations.</h2>
+        <p>Michelle leads Purpose in Bloom with an editorial perspective rooted in warmth, authenticity, and refined design. She creates events that feel elevated, personal, and thoughtfully composed.</p>
+      </div>
+      <div class="about-card" aria-labelledby="signature-services">
+        <p id="signature-services" class="about-card-label">Signature Services</p>
+        <ul>
+          <li>Luxury Celebrations</li>
+          <li>Curated Guest Experiences</li>
+          <li>Editorial Event Styling</li>
+          <li>Legacy & Tribute Design</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="section services">
+    <div class="section-inner services-inner">
+      <div class="section-copy">
+        <p class="eyebrow">Signature Services</p>
+        <h2>Events designed with intention and refined detail.</h2>
+        <p>Each service blends thoughtful planning, elegant design, and seamless execution to ensure your celebration feels cohesive and effortless from start to finish.</p>
+      </div>
+      <div class="services-grid">
+        <article class="service-card">
+          <p class="service-icon" aria-hidden="true">✨</p>
+          <h3>Event Curation</h3>
+          <p>A guided process that translates your vision into an event aligned with purpose and poise.</p>
+        </article>
+        <article class="service-card">
+          <p class="service-icon" aria-hidden="true">🎨</p>
+          <h3>Design & Styling</h3>
+          <p>Elegant spaces and layered textures curated for timeless beauty and meaningful connection.</p>
+        </article>
+        <article class="service-card">
+          <p class="service-icon" aria-hidden="true">🤝</p>
+          <h3>Vendor Collaboration</h3>
+          <p>Partnerships with trusted artisans ensure every element flows with precision and grace.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section contact">
+    <div class="contact-inner">
+      <div class="contact-copy">
+        <p class="eyebrow">Let’s collaborate</p>
+        <h2>Share your vision — we’ll design an experience that feels beautifully intentional.</h2>
+        <p class="contact-intro">From intimate gatherings to legacy tributes, every Purpose in Bloom event reflects refined artistry and heartfelt connection.</p>
+        <div class="contact-details">
+          <div class="contact-card">
+            <p class="contact-card-label">Email</p>
+            <p class="contact-card-value"><a href="mailto:michelle@purposeinbloom.com">michelle@purposeinbloom.com</a></p>
+          </div>
+          <div class="contact-card">
+            <p class="contact-card-label">Location</p>
+            <p class="contact-card-value">Serving the greater metropolitan area</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form-card">
+        <div class="contact-panel">
+          <p class="eyebrow">Inquiry</p>
+          <h3>Tell us about your event.</h3>
+          <p class="contact-panel-copy">Please include the occasion, estimated timeline, and any design inspiration you already love.</p>
+        </div>
+        <form class="contact-form" action="#" method="post">
+          <label class="form-label">
+            <span>Name</span>
+            <input type="text" name="name" placeholder="Your Name" required />
+          </label>
+          <label class="form-label">
+            <span>Email</span>
+            <input type="email" name="email" placeholder="Your Email" required />
+          </label>
+          <label class="form-label">
+            <span>Message</span>
+            <textarea name="message" placeholder="Share your event details..." rows="6" required></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary btn-contact">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <p>&copy; 2024–2026 Purpose in Bloom by Michelle</p>
+      <p>Designed for moments that feel beautifully intentional.</p>
+    </div>
+  </footer>
+
+  <!-- Smooth Scroll -->
+  <script>
+    document.querySelectorAll('a[href^="#"]').forEach(link => {
+      link.addEventListener('click', e => {
+        const href = link.getAttribute('href');
+        if (href.length > 1) {
+          e.preventDefault();
+          document.querySelector(href)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>

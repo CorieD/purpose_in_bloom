@@ -1,0 +1,367 @@
+﻿/* === Fonts === */
+@import url('[fonts.googleapis.com](https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap)');
+
+/* === Root Variables === */
+:root {
+  --bg-color: #f7efe2;
+  --text-color: #1f1a16;
+  --accent-color: #7d5a35;
+  --section-bg: #fff8f1;
+  --surface: #ffffff;
+  --muted: #6a5f53;
+  --shadow-soft: 0 12px 40px rgba(31, 26, 22, 0.08);
+  --shadow-strong: 0 25px 70px rgba(31, 26, 22, 0.12);
+}
+
+/* === Reset === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  line-height: 1.6;
+}
+
+/* === Typography === */
+h1, h2, h3, h4 {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 500;
+  line-height: 1.1;
+  color: var(--text-color);
+}
+
+p {
+  font-size: 1.05rem;
+  color: var(--muted);
+}
+
+/* === Navbar === */
+.navbar {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  background: rgba(247,239,226,0.92);
+  backdrop-filter: blur(15px);
+  border-bottom: 1px solid rgba(31,26,22,0.08);
+  z-index: 1000;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem 2rem;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  text-decoration: none;
+  color: var(--text-color);
+  font-weight: 600;
+}
+
+.brand-mark {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--text-color);
+  color: var(--bg-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 700;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--text-color);
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: var(--accent-color);
+}
+
+/* === Hero === */
+.hero {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1f1a16, #3d3227);
+  color: #f7efe2;
+  padding: 120px 2rem 80px;
+  display: flex;
+  align-items: center;
+}
+
+.hero-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.25em;
+  font-size: 0.75rem;
+  margin-bottom: 1.25rem;
+  opacity: 0.9;
+}
+
+.hero-text h1 {
+  font-size: clamp(2.8rem, 5vw, 5rem);
+  margin-bottom: 1.5rem;
+  color: #ffffff !important;
+  opacity: 1;
+}
+
+.hero-copy {
+  max-width: 600px;
+  margin-bottom: 2rem;
+  opacity: 0.9;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+/* === Buttons === */
+.btn {
+  border-radius: 999px;
+  padding: 1rem 2rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background: #f7efe2;
+  color: #1f1a16;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-soft);
+}
+
+.btn-secondary {
+  border: 1px solid rgba(247,239,226,0.5);
+  color: #f7efe2;
+}
+
+.btn-secondary:hover {
+  background: rgba(247,239,226,0.1);
+}
+
+/* === Hero Card === */
+.hero-card {
+  background: var(--surface);
+  color: var(--text-color);
+  border-radius: 28px;
+  padding: 2.5rem;
+  box-shadow: var(--shadow-strong);
+  max-width: 420px;
+  border: 1px solid rgba(31,26,22,0.08);
+}
+
+.hero-card h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+/* === Sections === */
+.section {
+  padding: 100px 2rem;
+}
+
+.section-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  gap: 2.5rem;
+}
+
+/* === About === */
+.about-inner {
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: start;
+}
+
+.about-card {
+  background: var(--text-color);
+  color: #f5efe3;
+  border-radius: 28px;
+  padding: 2rem;
+  box-shadow: var(--shadow-strong);
+}
+
+/* === Services === */
+.services-inner {
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.75rem;
+}
+
+.service-card {
+  background: #fff;
+  border-radius: 28px;
+  padding: 2rem;
+  box-shadow: var(--shadow-soft);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-strong);
+}
+
+/* === Contact === */
+.section.contact {
+  background: #11120f;
+  color: #f5efe3;
+}
+
+.contact-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.contact-card a {
+  color: #f7efe2;
+  text-decoration: none;
+}
+
+.contact-form-card {
+  background: var(--surface);
+  border-radius: 34px;
+  padding: 3rem;
+  box-shadow: var(--shadow-strong);
+}
+
+/* === Contact Form === */
+.form-label {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.form-label span {
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  color: #8a715a;
+}
+
+.form-label input,
+.form-label textarea {
+  width: 100%;
+  padding: 1.1rem 1.25rem;
+  border: 1px solid #d8c9b3;
+  border-radius: 20px;
+  background: #fff;
+  font-family: 'Inter', sans-serif;
+  font-size: 1rem;
+  color: #1b170f;
+}
+
+.form-label input:focus,
+.form-label textarea:focus {
+  border-color: var(--accent-color);
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(125,90,53,0.12);
+}
+
+.btn-contact {
+  align-self: start;
+  background: #1b170f;
+  color: #f7efe2;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-contact:hover {
+  background: #3f3a31;
+  transform: translateY(-2px);
+}
+
+/* === Footer === */
+.footer {
+  background: #1f1a16;
+  color: #d5c6a2;
+  text-align: center;
+  padding: 2rem;
+}
+
+/* === Responsive === */
+@media (max-width: 1000px) {
+  .hero-inner,
+  .about-inner,
+  .services-inner,
+  .contact-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding-top: 100px;
+  }
+
+  .btn {
+    width: 100%;
+  }
+}
+
+/* === Portfolio / Past Events === */
+.portfolio-inner {
+  grid-template-columns: 1fr;
+}
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.portfolio-item {
+  overflow: hidden;
+  border-radius: 24px;
+  box-shadow: var(--shadow-soft);
+  background: #fff;
+}
+
+.portfolio-item img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.portfolio-item:hover img {
+  transform: scale(1.05);
+}
